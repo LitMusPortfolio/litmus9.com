@@ -1,5 +1,12 @@
 [
   {
+    "title": "最低",
+    "categories": ["music", "illustration", "movie"],
+    "description": "作曲、イラスト、映像",
+    "requester": "LitMus",
+    "link": "https://youtu.be/_HHAc68T-HE"
+  },
+  {
     "title": "VOICEVOXソング 離途",
     "categories": ["other", "direction"],
     "description": "キャラクターボイス収録、ディレクション",
