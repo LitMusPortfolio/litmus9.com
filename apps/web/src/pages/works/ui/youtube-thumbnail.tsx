@@ -21,6 +21,7 @@ const YoutubeThumbnail = ({
         src={src}
         alt={title}
         loading="lazy"
+        referrerPolicy="no-referrer"
         className="absolute top-0 left-0 size-full object-cover text-transparent"
       />
       {Option.isSome(youtubeThumbnail) ? <PlayOverlay /> : null}
