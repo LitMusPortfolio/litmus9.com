@@ -24,7 +24,7 @@ const YoutubeThumbnail = ({ link, title, thumbnail }: YoutubeThumbnailProps): Re
           loading="lazy"
           className="absolute top-0 left-0 size-full object-cover text-transparent"
         />
-        {Option.isSome(youtubeThumbnail) ? <PlayOverlay /> : null}
+        {Option.match(youtubeThumbnail, { onNone: () => undefined, onSome: () => <PlayOverlay /> })}
       </>
     ),
   });
