@@ -15,7 +15,9 @@ const WorkInfo = ({ work }: Readonly<{ work: Work }>): ReactNode => (
         {work.title}
       </a>
     </h3>
-    <p className="max-xl:text-caption max-xl:my-0 max-xl:leading-normal">{work.description}</p>
+    <p className="whitespace-pre-line max-xl:text-caption max-xl:my-0 max-xl:leading-normal">
+      {work.description}
+    </p>
   </div>
 );
 
