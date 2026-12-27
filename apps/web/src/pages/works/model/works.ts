@@ -16,6 +16,7 @@ const WorkSchema = Schema.Struct({
   description: Schema.String,
   requester: Schema.String,
   link: Schema.NonEmptyString,
+  thumbnail: Schema.optional(Schema.NonEmptyString),
 });
 
 type WorkCategory = typeof WorkCategorySchema.Type;
