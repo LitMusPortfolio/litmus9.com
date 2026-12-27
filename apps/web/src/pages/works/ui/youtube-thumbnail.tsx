@@ -13,8 +13,10 @@ type YoutubeThumbnailProps = Readonly<{
 
 const YoutubeThumbnail = ({ link, title, thumbnail }: YoutubeThumbnailProps): ReactNode => {
   const youtubeThumbnail = youtubeThumbnailOf(link);
-  const src = Option.fromNullishOr(thumbnail).pipe(Option.orElse(() => youtubeThumbnail));
-  return Option.match(src, {
+  const thumbnailSrc = Option.fromNullishOr(thumbnail).pipe(
+    Option.orElse(() => youtubeThumbnail),
+  );
+  return Option.match(thumbnailSrc, {
     onNone: () => <div className="bg-background size-full" />,
     onSome: (src) => (
       <>
@@ -22,7 +24,6 @@ const YoutubeThumbnail = ({ link, title, thumbnail }: YoutubeThumbnailProps): Re
           src={src}
           alt={title}
           loading="lazy"
-          referrerPolicy="no-referrer"
           className="absolute top-0 left-0 size-full object-cover text-transparent"
         />
         {Option.isSome(youtubeThumbnail) ? <PlayOverlay /> : null}
